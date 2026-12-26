@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-label="Chirag Gowda industrial synthesizer profile panel">
+<defs>
+  <linearGradient id="case" x2="0" y2="1"><stop stop-color="#30363b"/><stop offset="1" stop-color="#171c20"/></linearGradient>
+  <linearGradient id="knob" x2="1" y2="1"><stop stop-color="#62696c"/><stop offset=".45" stop-color="#30373b"/><stop offset="1" stop-color="#101518"/></linearGradient>
+  <pattern id="grille" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.5" fill="#0d1215"/></pattern>
+  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#285548" stroke-width=".7"/></pattern>
+</defs>
+<rect x="2" y="3" width="896" height="414" rx="20" fill="url(#case)" stroke="#586167" stroke-width="2"/>
+<rect x="13" y="14" width="874" height="392" rx="13" fill="none" stroke="#424b50"/>
+<g font-family="monospace" fill="#aeb8b9">
+<text x="37" y="43" font-size="12" letter-spacing="3">CG / PROFILE SYSTEM</text>
+<text x="863" y="43" text-anchor="end" font-size="11" letter-spacing="2">MODEL 01 · SYNTH</text>
+<path d="M35 54H865" stroke="#566166"/>
+<rect x="36" y="72" width="548" height="166" rx="8" fill="#0b1915" stroke="#54695f" stroke-width="2"/>
+<rect x="44" y="80" width="532" height="150" rx="4" fill="url(#grid)"/>
+<text x="59" y="105" font-size="11" fill="#82d5a7" letter-spacing="2">● ONLINE   /   DEVELOPER</text>
+<text x="57" y="153" font-size="42" font-weight="bold" fill="#c3f8d5" letter-spacing="-2">CHIRAG GOWDA</text>
+<text x="59" y="177" font-size="12" fill="#80cfa1" letter-spacing="1">AI · FULL STACK · SOFTWARE ENGINEERING</text>
+<path d="M59 207h38l9-4 8 8 12-19 13 27 12-18 8 6h45l10-7 8 12 10-22 12 28 12-16 9 5h44l8-6 9 11 11-22 12 26 12-15 9 5h45l9-7 8 12 12-23 12 26 11-15 9 6h49" fill="none" stroke="#77edac" stroke-width="2"/>
+<rect x="607" y="72" width="254" height="166" rx="8" fill="#22292d" stroke="#4d575c"/>
+<rect x="620" y="85" width="228" height="122" rx="5" fill="url(#grille)" stroke="#3e484c"/>
+<circle cx="637" cy="221" r="4" fill="#77edac"/>
+<text x="649" y="225" font-size="10" letter-spacing="1">SIGNAL ACTIVE</text>
+<path d="M35 253H865" stroke="#586167"/>
+<text x="37" y="273" font-size="10" letter-spacing="2">CONTROL MODULES</text>
+</g>
+<g><circle cx="105" cy="332" r="31" fill="#12181b" stroke="#687277"/>
+<path d="M80.3 356.7L77.4 359.6" stroke="#83d6a5" stroke-width="2"/>
+<path d="M72.7 345.4L69.0 346.9" stroke="#83d6a5" stroke-width="2"/>
+<path d="M70.0 332.0L66.0 332.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M72.7 318.6L69.0 317.1" stroke="#83d6a5" stroke-width="2"/>
+<path d="M80.3 307.3L77.4 304.4" stroke="#83d6a5" stroke-width="2"/>
+<path d="M91.6 299.7L90.1 296.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M105.0 297.0L105.0 293.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M118.4 299.7L119.9 296.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M129.7 307.3L132.6 304.4" stroke="#647074" stroke-width="2"/>
+<path d="M137.3 318.6L141.0 317.1" stroke="#647074" stroke-width="2"/>
+<path d="M140.0 332.0L144.0 332.0" stroke="#647074" stroke-width="2"/>
+<path d="M137.3 345.4L141.0 346.9" stroke="#647074" stroke-width="2"/>
+<path d="M129.7 356.7L132.6 359.6" stroke="#647074" stroke-width="2"/>
+<circle cx="105" cy="332" r="25" fill="url(#knob)" stroke="#727b7d"/><path d="M91.4 325.7L84.2 322.3" stroke="#a1efb8" stroke-width="3" stroke-linecap="round"/><text x="105" y="389" text-anchor="middle" font-family="monospace" font-size="11" fill="#c2cbca">AI / ML</text></g>
+<g><circle cx="244" cy="332" r="31" fill="#12181b" stroke="#687277"/>
+<path d="M219.3 356.7L216.4 359.6" stroke="#83d6a5" stroke-width="2"/>
+<path d="M211.7 345.4L208.0 346.9" stroke="#83d6a5" stroke-width="2"/>
+<path d="M209.0 332.0L205.0 332.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M211.7 318.6L208.0 317.1" stroke="#83d6a5" stroke-width="2"/>
+<path d="M219.3 307.3L216.4 304.4" stroke="#83d6a5" stroke-width="2"/>
+<path d="M230.6 299.7L229.1 296.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M244.0 297.0L244.0 293.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M257.4 299.7L258.9 296.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M268.7 307.3L271.6 304.4" stroke="#83d6a5" stroke-width="2"/>
+<path d="M276.3 318.6L280.0 317.1" stroke="#647074" stroke-width="2"/>
+<path d="M279.0 332.0L283.0 332.0" stroke="#647074" stroke-width="2"/>
+<path d="M276.3 345.4L280.0 346.9" stroke="#647074" stroke-width="2"/>
+<path d="M268.7 356.7L271.6 359.6" stroke="#647074" stroke-width="2"/>
+<circle cx="244" cy="332" r="25" fill="url(#knob)" stroke="#727b7d"/><path d="M234.6 320.3L229.5 314.1" stroke="#a1efb8" stroke-width="3" stroke-linecap="round"/><text x="244" y="389" text-anchor="middle" font-family="monospace" font-size="11" fill="#c2cbca">BACKEND</text></g>
+<g><circle cx="383" cy="332" r="31" fill="#12181b" stroke="#687277"/>
+<path d="M358.3 356.7L355.4 359.6" stroke="#83d6a5" stroke-width="2"/>
+<path d="M350.7 345.4L347.0 346.9" stroke="#83d6a5" stroke-width="2"/>
+<path d="M348.0 332.0L344.0 332.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M350.7 318.6L347.0 317.1" stroke="#83d6a5" stroke-width="2"/>
+<path d="M358.3 307.3L355.4 304.4" stroke="#83d6a5" stroke-width="2"/>
+<path d="M369.6 299.7L368.1 296.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M383.0 297.0L383.0 293.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M396.4 299.7L397.9 296.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M407.7 307.3L410.6 304.4" stroke="#83d6a5" stroke-width="2"/>
+<path d="M415.3 318.6L419.0 317.1" stroke="#83d6a5" stroke-width="2"/>
+<path d="M418.0 332.0L422.0 332.0" stroke="#647074" stroke-width="2"/>
+<path d="M415.3 345.4L419.0 346.9" stroke="#647074" stroke-width="2"/>
+<path d="M407.7 356.7L410.6 359.6" stroke="#647074" stroke-width="2"/>
+<circle cx="383" cy="332" r="25" fill="url(#knob)" stroke="#727b7d"/><path d="M379.6 317.4L377.8 309.6" stroke="#a1efb8" stroke-width="3" stroke-linecap="round"/><text x="383" y="389" text-anchor="middle" font-family="monospace" font-size="11" fill="#c2cbca">FRONTEND</text></g>
+<g><circle cx="522" cy="332" r="31" fill="#12181b" stroke="#687277"/>
+<path d="M497.3 356.7L494.4 359.6" stroke="#83d6a5" stroke-width="2"/>
+<path d="M489.7 345.4L486.0 346.9" stroke="#83d6a5" stroke-width="2"/>
+<path d="M487.0 332.0L483.0 332.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M489.7 318.6L486.0 317.1" stroke="#83d6a5" stroke-width="2"/>
+<path d="M497.3 307.3L494.4 304.4" stroke="#83d6a5" stroke-width="2"/>
+<path d="M508.6 299.7L507.1 296.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M522.0 297.0L522.0 293.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M535.4 299.7L536.9 296.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M546.7 307.3L549.6 304.4" stroke="#83d6a5" stroke-width="2"/>
+<path d="M554.3 318.6L558.0 317.1" stroke="#83d6a5" stroke-width="2"/>
+<path d="M557.0 332.0L561.0 332.0" stroke="#83d6a5" stroke-width="2"/>
+<path d="M554.3 345.4L558.0 346.9" stroke="#647074" stroke-width="2"/>
+<path d="M546.7 356.7L549.6 359.6" stroke="#647074" stroke-width="2"/>
+<circle cx="522" cy="332" r="25" fill="url(#knob)" stroke="#727b7d"/><path d="M525.4 317.4L527.2 309.6" stroke="#a1efb8" stroke-width="3" stroke-linecap="round"/><text x="522" y="389" text-anchor="middle" font-family="monospace" font-size="11" fill="#c2cbca">SYSTEMS</text></g>
+<g font-family="monospace"><rect x="660" y="283" width="201" height="105" rx="6" fill="#171d20" stroke="#4c565a"/><text x="672" y="300" font-size="9" fill="#aeb8b9" letter-spacing="1">SEQUENCER</text>
+<rect x="672" y="310" width="16" height="15" rx="2" fill="#7ddd9e" stroke="#26332e"/>
+<rect x="695" y="310" width="16" height="15" rx="2" fill="#34413e" stroke="#26332e"/>
+<rect x="718" y="310" width="16" height="15" rx="2" fill="#c6a763" stroke="#26332e"/>
+<rect x="741" y="310" width="16" height="15" rx="2" fill="#3c5550" stroke="#26332e"/>
+<rect x="764" y="310" width="16" height="15" rx="2" fill="#7ddd9e" stroke="#26332e"/>
+<rect x="787" y="310" width="16" height="15" rx="2" fill="#34413e" stroke="#26332e"/>
+<rect x="810" y="310" width="16" height="15" rx="2" fill="#c6a763" stroke="#26332e"/>
+<rect x="833" y="310" width="16" height="15" rx="2" fill="#3c5550" stroke="#26332e"/>
+<rect x="672" y="333" width="16" height="15" rx="2" fill="#3c5550" stroke="#26332e"/>
+<rect x="695" y="333" width="16" height="15" rx="2" fill="#7ddd9e" stroke="#26332e"/>
+<rect x="718" y="333" width="16" height="15" rx="2" fill="#34413e" stroke="#26332e"/>
+<rect x="741" y="333" width="16" height="15" rx="2" fill="#c6a763" stroke="#26332e"/>
+<rect x="764" y="333" width="16" height="15" rx="2" fill="#3c5550" stroke="#26332e"/>
+<rect x="787" y="333" width="16" height="15" rx="2" fill="#7ddd9e" stroke="#26332e"/>
+<rect x="810" y="333" width="16" height="15" rx="2" fill="#34413e" stroke="#26332e"/>
+<rect x="833" y="333" width="16" height="15" rx="2" fill="#c6a763" stroke="#26332e"/>
+<rect x="672" y="356" width="16" height="15" rx="2" fill="#c6a763" stroke="#26332e"/>
+<rect x="695" y="356" width="16" height="15" rx="2" fill="#3c5550" stroke="#26332e"/>
+<rect x="718" y="356" width="16" height="15" rx="2" fill="#7ddd9e" stroke="#26332e"/>
+<rect x="741" y="356" width="16" height="15" rx="2" fill="#34413e" stroke="#26332e"/>
+<rect x="764" y="356" width="16" height="15" rx="2" fill="#c6a763" stroke="#26332e"/>
+<rect x="787" y="356" width="16" height="15" rx="2" fill="#3c5550" stroke="#26332e"/>
+<rect x="810" y="356" width="16" height="15" rx="2" fill="#7ddd9e" stroke="#26332e"/>
+<rect x="833" y="356" width="16" height="15" rx="2" fill="#34413e" stroke="#26332e"/>
+</g>
+<circle cx="22" cy="23" r="4" fill="#151a1d" stroke="#687175"/><path d="M20 25l4 -4" stroke="#687175"/>
+<circle cx="878" cy="23" r="4" fill="#151a1d" stroke="#687175"/><path d="M876 25l4 -4" stroke="#687175"/>
+<circle cx="22" cy="397" r="4" fill="#151a1d" stroke="#687175"/><path d="M20 399l4 -4" stroke="#687175"/>
+<circle cx="878" cy="397" r="4" fill="#151a1d" stroke="#687175"/><path d="M876 399l4 -4" stroke="#687175"/>
+</svg>
