@@ -44,11 +44,6 @@
 ## 🔗 Connect with Me
 <p align="center"><a href="https://github.com/chiruu-git">GitHub · @chiruu-git</a></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=chiruu-git&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=chiruu-git&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=chiruu-git&theme=github-dark&mode=dark" />
-</picture>
 
 <div align="center">
   <!---->
